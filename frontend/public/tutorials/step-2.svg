@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="填写邮箱示意图">
+  <rect width="640" height="360" rx="18" fill="#f6f8ff"/>
+  <circle cx="580" cy="300" r="100" fill="#eaf0ff"/>
+  <circle cx="60" cy="60" r="80" fill="#e6ebff"/>
+  <text x="320" y="62" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="700" fill="#1c2233">第二步 · 填写邮箱</text>
+  <g transform="translate(170,120)">
+    <rect width="300" height="160" rx="16" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+    <path d="M24 56 L150 140 L276 56" fill="none" stroke="#818cf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="20" y="24" width="260" height="112" rx="12" fill="none" stroke="#c7d2fe" stroke-width="3"/>
+    <path d="M20 36 L150 122 L280 36" fill="none" stroke="#4f46e5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(232,246)">
+    <rect width="176" height="34" rx="17" fill="#eef2ff"/>
+    <text x="88" y="22" text-anchor="middle" font-family="monospace" font-size="15" fill="#4f46e5">you@example.com</text>
+  </g>
+  <text x="320" y="326" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#5c6779">订单链接将发到这个邮箱，用于找回与售后</text>
+</svg>

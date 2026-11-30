@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="挑选商品示意图">
+  <rect width="640" height="360" rx="18" fill="#f6f8ff"/>
+  <circle cx="560" cy="60" r="90" fill="#e6ebff"/>
+  <circle cx="70" cy="320" r="70" fill="#eaf0ff"/>
+  <text x="320" y="62" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="700" fill="#1c2233">第一步 · 挑选商品</text>
+  <g transform="translate(150,110)">
+    <rect width="150" height="180" rx="14" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+    <rect x="18" y="18" width="114" height="60" rx="10" fill="#eef2ff"/>
+    <circle cx="75" cy="48" r="18" fill="#6366f1"/>
+    <text x="75" y="55" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">N</text>
+    <rect x="18" y="94" width="86" height="10" rx="5" fill="#d9def0"/>
+    <rect x="18" y="114" width="60" height="10" rx="5" fill="#e6e9f0"/>
+    <rect x="18" y="142" width="70" height="20" rx="10" fill="#4f46e5"/>
+    <text x="53" y="157" text-anchor="middle" font-size="12" fill="#fff">查看详情</text>
+  </g>
+  <g transform="translate(340,110)">
+    <rect width="150" height="180" rx="14" fill="#ffffff" stroke="#e6e9f0" stroke-width="2"/>
+    <rect x="18" y="18" width="114" height="60" rx="10" fill="#f1f5ff"/>
+    <circle cx="75" cy="48" r="18" fill="#818cf8"/>
+    <text x="75" y="55" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">N</text>
+    <rect x="18" y="94" width="96" height="10" rx="5" fill="#d9def0"/>
+    <rect x="18" y="114" width="66" height="10" rx="5" fill="#e6e9f0"/>
+    <rect x="18" y="142" width="70" height="20" rx="10" fill="#eef2ff"/>
+    <text x="53" y="157" text-anchor="middle" font-size="12" fill="#4f46e5">查看详情</text>
+  </g>
+  <text x="320" y="330" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#5c6779">进入商品详情页，确认规格与售后条款</text>
+</svg>

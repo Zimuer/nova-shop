@@ -1,0 +1,12 @@
+# Docker 构建上下文排除项（docker compose build 从项目根作为 context）
+**/node_modules
+**/dist
+.git
+.workbuddy
+uploads
+*.tar.gz
+deploy/uploads
+frontend/.vite
+admin/.vite
+**/*.log
+# 注意：保留 backend/target/*.jar，供后端镜像 COPY

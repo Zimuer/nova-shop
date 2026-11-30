@@ -1,0 +1,23 @@
+# ===== 依赖与构建产物 =====
+node_modules/
+dist/
+backend/target/
+*.tar.gz
+
+# ===== 本地状态 / 隐私数据 =====
+.workbuddy/
+uploads/
+*.log
+
+# ===== 环境变量（含真实密钥，绝不入库）=====
+.env
+deploy/.env
+.env.*
+!.env.example
+
+# ===== IDE / 操作系统 =====
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

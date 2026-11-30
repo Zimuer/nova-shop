@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="查看交付示意图">
+  <rect width="640" height="360" rx="18" fill="#f6f8ff"/>
+  <circle cx="570" cy="80" r="96" fill="#e6ebff"/>
+  <text x="320" y="62" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="700" fill="#1c2233">第四步 · 查看交付</text>
+  <g transform="translate(170,104)">
+    <rect width="300" height="160" rx="16" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+    <rect x="20" y="22" width="260" height="24" rx="8" fill="#eef2ff"/>
+    <text x="34" y="40" font-size="14" fill="#4f46e5">订单已支付 · 交付完成</text>
+    <rect x="20" y="64" width="260" height="40" rx="8" fill="#1e2233"/>
+    <text x="34" y="90" font-family="monospace" font-size="15" fill="#a5f3d0">NOVA-PRO-XXXX-XXXX-XXXX</text>
+    <rect x="20" y="118" width="100" height="24" rx="12" fill="#4f46e5"/>
+    <text x="70" y="135" text-anchor="middle" font-size="13" fill="#fff">复制激活码</text>
+  </g>
+  <g transform="translate(452,196)">
+    <circle r="42" fill="#059669"/>
+    <path d="M-18 0 L-4 16 L20 -14" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="320" y="326" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#5c6779">回到订单页查看交付结果，卡密或链接已生成</text>
+</svg>

@@ -1,0 +1,73 @@
+server:
+  port: 8080
+  shutdown: graceful
+
+spring:
+  application:
+    name: nova-shop
+  datasource:
+    # stringtype=unspecified：让 PG 自动把 String 参数推断为 jsonb 等类型（写入 JSONB 列必需）
+    url: ${DB_URL:jdbc:postgresql://192.168.150.101:5433/nova_shop?stringtype=unspecified}
+    username: ${DB_USER:root}
+    password: ${DB_PASS:1234}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 10000
+  jackson:
+    # null 字段保留：前端 mock 明确返回 next_cursor:null 等，字段缺失/为 null 前端均可处理
+    # R 信封的 data/error 互斥由 @JsonInclude(NON_NULL) 在 R 类上单独保证
+    time-zone: Asia/Shanghai
+    property-naming-strategy: SNAKE_CASE
+  mvc:
+    problemdetails:
+      enabled: false
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 250MB
+
+# 应用配置：JWT 密钥与管理账号（生产环境务必用环境变量覆盖）
+app:
+  jwt:
+    secret: ${JWT_SECRET:nova-shop-dev-secret-key-change-me-please-32bytes}
+    expire-hours: ${JWT_EXPIRE_HOURS:168}
+  admin:
+    email: ${ADMIN_EMAIL:admin@nova.shop}
+    password: ${ADMIN_PASSWORD:Admin@123456}
+  upload:
+    dir: ${UPLOAD_DIR:./uploads/tickets}
+    image-dir: ${UPLOAD_IMAGE_DIR:./uploads/images}
+  order:
+    # 支付超时关单：每 30 秒扫描一次，每轮最多关 200 单
+    close-scan-ms: ${ORDER_CLOSE_SCAN_MS:30000}
+    close-batch-size: ${ORDER_CLOSE_BATCH_SIZE:200}
+
+# 演示用支付回调验签密钥（生产环境应改为渠道公钥/官方 SDK 验签，并通过环境变量注入）
+pay:
+  callback:
+    secret: ${PAY_CALLBACK_SECRET:nova-demo-secret}
+  alipay:
+    app-id: ${ALIPAY_APP_ID:}
+    private-key: ${ALIPAY_PRIVATE_KEY:}
+    public-key: ${ALIPAY_PUBLIC_KEY:}
+    sandbox: ${ALIPAY_SANDBOX:true}
+  wechat:
+    app-id: ${WECHAT_APP_ID:}
+    mch-id: ${WECHAT_MCH_ID:}
+    api-v3-key: ${WECHAT_API_V3_KEY:}
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    call-setters-on-nulls: true
+  global-config:
+    db-config:
+      id-type: auto
+  mapper-locations: classpath*:mapper/**/*.xml
+
+logging:
+  level:
+    com.nova.shop: INFO
+    org.springframework.jdbc: WARN
